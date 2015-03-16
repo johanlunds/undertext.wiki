@@ -1,4 +1,6 @@
 ```
+= Download subtitles for your movies and your tv episodes from OpenSubtitles.org =
+
 = Notice: This project is discontinued. I recommend [http://eduo.info/apps/soleol SolEol] instead. =
 
 <wiki:toc max_depth="3" />
