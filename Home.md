@@ -47,3 +47,10 @@ Copyright (c) 2009 Johan Lundström. Released as open source under the BSD licen
 
 http://undertext.googlecode.com/svn/site/mac.gif http://undertext.googlecode.com/svn/site/sparkle.gif http://undertext.googlecode.com/svn/site/osdb.gif
 ```
+
+= Links =
+
+* [OpenSubtitles.org](http://www.opensubtitles.org)
+* [SubDownloader](http://subdownloader.net/)
+* [SolEol](http://eduo.info/soleol/)
+* [OpenSubtitles.org Trac](http://trac.opensubtitles.org/projects/opensubtitles)
